@@ -1,4 +1,4 @@
-**DAY 1** WIRESHARK 
+
 STEP 1 : Open the chrome and sign up in altoro mutual website "http://altoro.testfire.net/login.jsp"
 ![website ](https://github.com/user-attachments/assets/019f540e-f39b-4544-94ea-c04094d1a99b)
 
