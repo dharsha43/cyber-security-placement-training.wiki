@@ -7,3 +7,4 @@ volatility -f memdump.raw --profile=Win7SP1x64 netscan
 volatility --info | grep Plugin
 git clone https://github.com/volatilityfoundation/volatility.git
 git clone https://github.com/volatilityfoundation/volatility3.git
+git clone https://github.com/volatilityfoundation/volatility.git
